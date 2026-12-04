@@ -207,7 +207,7 @@ function App() {
                     </p>
                     <div className="bg-amber-50 border border-amber-200 rounded p-3 text-left text-xs text-amber-800 mb-5">
                         <p className="font-semibold mb-1">💡 Solusi Mudah:</p>
-                        <p>Silakan klik tombol di bawah untuk mengunduh installer manual (.exe) melalui browser, lalu install untuk memperbarui aplikasi.</p>
+                        <p>Silakan klik tombol di bawah untuk mengunduh installer manual (.msi / .exe) melalui browser, lalu install untuk memperbarui aplikasi.</p>
                     </div>
                     <div className="flex flex-col gap-2">
                         <Button
@@ -218,7 +218,7 @@ function App() {
                                 await openUrl(updateError.exeUrl);
                             }}
                         >
-                            Download Installer (.exe) Manual
+                            Download Installer Manual
                         </Button>
                         <Button
                             icon={<ReloadOutlined />}
